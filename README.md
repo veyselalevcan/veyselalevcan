@@ -14,37 +14,50 @@
 
 I'm **Veysel Alevcan**, an AI and cybersecurity researcher in Lisbon. I'm a PhD researcher at COPELABS, Lusófona University, and a researcher at PDMFC SA.
 
-I build AI that protects industrial control systems (OT): it spots an attack, names the technique, scores the risk and proposes a response, while the plant's data stays on site. I also test how that AI itself can be attacked. The code, trained models and datasets are open.
+I build AI that protects industrial control systems (OT) and evaluate how LLM agents and AI models behave under attack: runtime supervision, indirect prompt injection defense, federated anomaly detection, and autonomous response with human-in-the-loop approval. The code, trained models, and datasets are open.
 
 ## Start here
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <sub>01 / AUTONOMOUS DEFENSE</sub>
-      <h3><a href="https://github.com/veyselalevcan/GRAD-RL-Autonomous-Cyber-Physical-Defense-for-ICS">GRAD-RL</a></h3>
-      <p>Detect, name, score and respond. A live defense pipeline for industrial control systems, with a human approval gate for high-risk actions.</p>
-      <p><a href="https://github.com/veyselalevcan/GRAD-RL-Autonomous-Cyber-Physical-Defense-for-ICS"><b>Open the pipeline →</b></a></p>
+      <sub>01 / AI SECURITY</sub>
+      <h3><a href="https://github.com/veyselalevcan/agent-supervisor-placement">Where Should the Supervisor of an LLM Agent Sit?</a></h3>
+      <p>Controlled study across 26,359 runs on indirect prompt injection, runtime supervisor placement, evidence-checked blocking, and OS-user isolation.</p>
+      <p>
+        <a href="https://arxiv.org/abs/2612.00080"><b>Read the paper (arXiv) →</b></a> &nbsp;·&nbsp;
+        <a href="https://github.com/veyselalevcan/agent-supervisor-placement"><b>Repository →</b></a> &nbsp;·&nbsp;
+        <a href="https://doi.org/10.5281/zenodo.24557264"><b>Dataset →</b></a>
+      </p>
     </td>
     <td width="50%" valign="top">
-      <sub>02 / MARITIME</sub>
-      <h3><a href="https://github.com/veyselalevcan/GRAD-RL--Maritime-Digital-Twin-testbed-MaCySTe">GRAD-RL on a virtual ship</a></h3>
-      <p>The same defense tested on a virtual FSRU vessel, against spoofed headings and flooded radar and message traffic.</p>
-      <p><a href="https://github.com/veyselalevcan/GRAD-RL--Maritime-Digital-Twin-testbed-MaCySTe"><b>Board the testbed →</b></a></p>
+      <sub>02 / AUTONOMOUS DEFENSE (GRAD-RL)</sub>
+      <h3><a href="https://github.com/veyselalevcan/GRAD-RL-Autonomous-Cyber-Physical-Defense-for-ICS">GRAD-RL: Cyber-Physical ICS Defense</a></h3>
+      <p>Detect, name, score, and respond. A live defense pipeline for industrial control systems mapped to MITRE ATT&CK for ICS, with a human approval gate for high-risk actions.</p>
+      <p>
+        <a href="https://github.com/veyselalevcan/GRAD-RL-Autonomous-Cyber-Physical-Defense-for-ICS"><b>Open the pipeline →</b></a> &nbsp;·&nbsp;
+        <a href="https://github.com/veyselalevcan/GRAD-RL--Maritime-Digital-Twin-testbed-MaCySTe"><b>Maritime testbed →</b></a>
+      </p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <sub>03 / FEDERATED LEARNING</sub>
+      <sub>03 / FEDERATED LEARNING (FL + WGAN-GP)</sub>
       <h3><a href="https://github.com/veyselalevcan/OT-ICS-Cybersecurity-Federated-Learning-and-GenerativeAI">Federated WGAN-GP</a></h3>
-      <p>Anomaly detection across industrial sites without sharing raw data. Code and models behind my IEEE Access paper.</p>
-      <p><a href="https://github.com/veyselalevcan/OT-ICS-Cybersecurity-Federated-Learning-and-GenerativeAI"><b>Explore the notebooks →</b></a></p>
+      <p>Decentralized anomaly detection across industrial sites without sharing raw data, combining Federated Learning with WGAN-GP augmentation. Published in IEEE Access (2026).</p>
+      <p>
+        <a href="https://ieeexplore.ieee.org/abstract/document/11569888/"><b>Read the paper (IEEE) →</b></a> &nbsp;·&nbsp;
+        <a href="https://github.com/veyselalevcan/OT-ICS-Cybersecurity-Federated-Learning-and-GenerativeAI"><b>Repository →</b></a>
+      </p>
     </td>
     <td width="50%" valign="top">
-      <sub>04 / AI SECURITY</sub>
-      <h3><a href="https://github.com/veyselalevcan/Adversarial_Machine_Learning">Adversarial AI Engine</a></h3>
-      <p>Automated stress tests for security classifiers: transfer attacks on malware detectors, with metrics for resilience.</p>
-      <p><a href="https://github.com/veyselalevcan/Adversarial_Machine_Learning"><b>Run the attacks →</b></a></p>
+      <sub>04 / AI COPILOT AGENTS</sub>
+      <h3><a href="https://github.com/veyselalevcan/copilot-agents">Copilot Agents for Security Teams</a></h3>
+      <p>Eight defensive Microsoft 365 Copilot agents covering OT incident triage, Azure/AWS/GCP IAM, GenAI threat modeling, A2A/MCP security, and governance.</p>
+      <p>
+        <a href="https://github.com/veyselalevcan/copilot-agents"><b>Open the repository →</b></a> &nbsp;·&nbsp;
+        <a href="https://github.com/veyselalevcan/copilot-agents/blob/main/INSTALL.md"><b>Setup guide →</b></a>
+      </p>
     </td>
   </tr>
 </table>
@@ -80,11 +93,12 @@ Eight defensive Microsoft 365 Copilot agents, built with Copilot Agent Builder. 
 
 | Paper | Venue | Links |
 |-------|-------|-------|
-| A Decentralized Federated WGAN-GP Framework for Anomaly Detection in Industrial Control Systems | IEEE Access, 2026 (published) | [IEEE Xplore](https://ieeexplore.ieee.org/abstract/document/11569888/) · [DOI](https://doi.org/10.1109/ACCESS.2026.3704897) · [Code](https://github.com/veyselalevcan/OT-ICS-Cybersecurity-Federated-Learning-and-GenerativeAI) |
-| GRAD-RL: Autonomous Cyber-Physical Defense for Industrial Control Systems via Graph-Augmented Hybrid AI and MITRE ATT&CK-Aligned Threat Classification | IEEE Access (under review) | [Code](https://github.com/veyselalevcan/GRAD-RL-Autonomous-Cyber-Physical-Defense-for-ICS) · [Dataset](https://doi.org/10.5281/zenodo.20433521) |
+| [Where Should the Supervisor of an LLM Agent Sit?](https://arxiv.org/abs/2612.00080) | arXiv:2612.00080, 2026 | [arXiv](https://arxiv.org/abs/2612.00080) · [PDF](https://arxiv.org/pdf/2612.00080) · [Code](https://github.com/veyselalevcan/agent-supervisor-placement) · [Dataset](https://doi.org/10.5281/zenodo.24557264) |
+| [A Decentralized Federated WGAN-GP Framework for Anomaly Detection in Industrial Control Systems](https://ieeexplore.ieee.org/abstract/document/11569888/) | IEEE Access, 2026 (published) | [IEEE Xplore](https://ieeexplore.ieee.org/abstract/document/11569888/) · [DOI](https://doi.org/10.1109/ACCESS.2026.3704897) · [Code](https://github.com/veyselalevcan/OT-ICS-Cybersecurity-Federated-Learning-and-GenerativeAI) |
+| [GRAD-RL: Autonomous Cyber-Physical Defense for Industrial Control Systems via Graph-Augmented Hybrid AI and MITRE ATT&CK-Aligned Threat Classification](https://github.com/veyselalevcan/GRAD-RL-Autonomous-Cyber-Physical-Defense-for-ICS) | IEEE Access (under review) | [Code](https://github.com/veyselalevcan/GRAD-RL-Autonomous-Cyber-Physical-Defense-for-ICS) · [Dataset](https://doi.org/10.5281/zenodo.20433521) |
 | AI-Aware Threat Modeling for Secure Healthcare IoT (second author) | IEEE Access (under revision) | |
-| When Ship Sensors Lie: Testing Autonomous Cyber Defence on a Virtual Vessel | [10th NATO NMIOTC Cyber Security Conference](https://nmiotc.nato.int/nmiotc-annual-conferences/cyber-security-conference/), 2026 | [Code](https://github.com/veyselalevcan/GRAD-RL--Maritime-Digital-Twin-testbed-MaCySTe) · [Dataset](https://doi.org/10.5281/zenodo.21130212) |
-| Beyond the Efficiency-Efficacy Dilemma: A Critical Analysis of Transferability in Adversarial Malware Detection | [IEEE RTSI 2026](https://2026.ieee-rtsi.org/), Finland | [Code](https://github.com/veyselalevcan/Adversarial_Machine_Learning) |
+| [When Ship Sensors Lie: Testing Autonomous Cyber Defence on a Virtual Vessel](https://github.com/veyselalevcan/GRAD-RL--Maritime-Digital-Twin-testbed-MaCySTe) | [10th NATO NMIOTC Cyber Security Conference](https://nmiotc.nato.int/nmiotc-annual-conferences/cyber-security-conference/), 2026 | [Code](https://github.com/veyselalevcan/GRAD-RL--Maritime-Digital-Twin-testbed-MaCySTe) · [Dataset](https://doi.org/10.5281/zenodo.21130212) |
+| [Beyond the Efficiency-Efficacy Dilemma: A Critical Analysis of Transferability in Adversarial Malware Detection](https://github.com/veyselalevcan/Adversarial_Machine_Learning) | [IEEE RTSI 2026](https://2026.ieee-rtsi.org/), Finland | [Code](https://github.com/veyselalevcan/Adversarial_Machine_Learning) |
 | Communication-Efficient Federated Anomaly Detection Across the IT/OT DMZ: A Deployment Architecture for Industrial Control Systems | [IEEE ETFA 2026](https://etfa2026.ieee-ies.org/), Sweden | |
 | Physics-Informed Generative AI-Framework for Secure Anomaly Detection in Class-Imbalanced Industrial Control Systems | [ARES 2026 workshop](https://www.ares-conference.eu/iwaps), Sweden | |
 
@@ -92,6 +106,7 @@ Eight defensive Microsoft 365 Copilot agents, built with Copilot Agent Builder. 
 
 | Dataset | What to look for |
 |---------|------------------|
+| [LLM Agent Supervisor Placement Logs](https://doi.org/10.5281/zenodo.24557264) | 287,919 event lines across 26,359 runs (v3) evaluating indirect prompt injection, runtime supervision, and OS-user isolation ([Code](https://github.com/veyselalevcan/agent-supervisor-placement)) |
 | [GRFICSv3 MITRE-Annotated ICS Security Dataset](https://doi.org/10.5281/zenodo.20433521) | 90,728 samples from a chemical-process digital twin, with every attack mapped to MITRE ATT&CK for ICS |
 | [GRAD-RL Maritime Dataset](https://doi.org/10.5281/zenodo.21130212) | Live telemetry and attack scenarios from the MaCySTe virtual ship |
 
