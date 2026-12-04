@@ -51,12 +51,13 @@ I build AI that protects industrial control systems (OT) and evaluate how LLM ag
       </p>
     </td>
     <td width="50%" valign="top">
-      <sub>04 / AI COPILOT AGENTS</sub>
-      <h3><a href="https://github.com/veyselalevcan/copilot-agents">Copilot Agents for Security Teams</a></h3>
-      <p>Eight defensive Microsoft 365 Copilot agents covering OT incident triage, Azure/AWS/GCP IAM, GenAI threat modeling, A2A/MCP security, and governance.</p>
+      <sub>04 / SPLIT & FEDERATED ICS LEARNING</sub>
+      <h3><a href="https://github.com/veyselalevcan/zone-partitioned-split-learning-ics">Zone-Partitioned Split Learning for ICS</a></h3>
+      <p>Protocol-fixed evaluation of IEC 62443 zone-partitioned split learning and cross-campaign federated anomaly detection on SWaT, WADI, and HAI 20.07.</p>
       <p>
-        <a href="https://github.com/veyselalevcan/copilot-agents"><b>Open the repository →</b></a> &nbsp;·&nbsp;
-        <a href="https://github.com/veyselalevcan/copilot-agents/blob/main/INSTALL.md"><b>Setup guide →</b></a>
+        <a href="https://github.com/veyselalevcan/zone-partitioned-split-learning-ics"><b>Repository →</b></a> &nbsp;·&nbsp;
+        <a href="https://github.com/veyselalevcan/zone-partitioned-split-learning-ics/blob/main/DESIGN.md"><b>Protocol →</b></a> &nbsp;·&nbsp;
+        <a href="https://doi.org/10.5281/zenodo.24684448"><b>Dataset →</b></a>
       </p>
     </td>
   </tr>
@@ -94,6 +95,7 @@ Eight defensive Microsoft 365 Copilot agents, built with Copilot Agent Builder. 
 | Paper | Venue | Links |
 |-------|-------|-------|
 | [Where Should the Supervisor of an LLM Agent Sit?](https://arxiv.org/abs/2612.00080) | arXiv:2612.00080, 2026 | [arXiv](https://arxiv.org/abs/2612.00080) · [PDF](https://arxiv.org/pdf/2612.00080) · [Code](https://github.com/veyselalevcan/agent-supervisor-placement) · [Dataset](https://doi.org/10.5281/zenodo.24557264) |
+| [Zone-Partitioned Split Learning for Anomaly Detection in Industrial Control Systems: A Protocol-Fixed Evaluation of Detection, Resilience and Leakage](https://github.com/veyselalevcan/zone-partitioned-split-learning-ics) | IEEE OJIES (submitted) | [Code](https://github.com/veyselalevcan/zone-partitioned-split-learning-ics) · [Protocol](https://github.com/veyselalevcan/zone-partitioned-split-learning-ics/blob/main/DESIGN.md) · [Dataset](https://doi.org/10.5281/zenodo.24684448) |
 | [A Decentralized Federated WGAN-GP Framework for Anomaly Detection in Industrial Control Systems](https://ieeexplore.ieee.org/abstract/document/11569888/) | IEEE Access, 2026 (published) | [IEEE Xplore](https://ieeexplore.ieee.org/abstract/document/11569888/) · [DOI](https://doi.org/10.1109/ACCESS.2026.3704897) · [Code](https://github.com/veyselalevcan/OT-ICS-Cybersecurity-Federated-Learning-and-GenerativeAI) |
 | [GRAD-RL: Autonomous Cyber-Physical Defense for Industrial Control Systems via Graph-Augmented Hybrid AI and MITRE ATT&CK-Aligned Threat Classification](https://github.com/veyselalevcan/GRAD-RL-Autonomous-Cyber-Physical-Defense-for-ICS) | IEEE Access (under review) | [Code](https://github.com/veyselalevcan/GRAD-RL-Autonomous-Cyber-Physical-Defense-for-ICS) · [Dataset](https://doi.org/10.5281/zenodo.20433521) |
 | AI-Aware Threat Modeling for Secure Healthcare IoT (second author) | IEEE Access (under revision) | |
@@ -107,10 +109,11 @@ Eight defensive Microsoft 365 Copilot agents, built with Copilot Agent Builder. 
 | Dataset | What to look for |
 |---------|------------------|
 | [LLM Agent Supervisor Placement Logs](https://doi.org/10.5281/zenodo.24557264) | 287,919 event lines across 26,359 runs (v3) evaluating indirect prompt injection, runtime supervision, and OS-user isolation ([Code](https://github.com/veyselalevcan/agent-supervisor-placement)) |
+| [Zone-Partitioned Split Learning ICS Artifacts](https://doi.org/10.5281/zenodo.24684448) | Protocol-fixed split learning and cross-campaign FL evaluation artifacts across SWaT, WADI, and HAI 20.07 ([Code](https://github.com/veyselalevcan/zone-partitioned-split-learning-ics)) |
 | [GRFICSv3 MITRE-Annotated ICS Security Dataset](https://doi.org/10.5281/zenodo.20433521) | 90,728 samples from a chemical-process digital twin, with every attack mapped to MITRE ATT&CK for ICS |
 | [GRAD-RL Maritime Dataset](https://doi.org/10.5281/zenodo.21130212) | Live telemetry and attack scenarios from the MaCySTe virtual ship |
 
-Both are released under CC BY 4.0.
+All datasets are released under CC BY 4.0.
 
 ## Funding
 
