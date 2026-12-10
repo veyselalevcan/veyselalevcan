@@ -41,7 +41,7 @@
   <rect x="0.5" y="0.5" width="1279" height="339" rx="22" fill="none" stroke="#94a3b8" stroke-opacity="0.18"/>
 
   <!-- text -->
-  <text x="72" y="92" font-size="15" font-weight="600" letter-spacing="3.2" fill="#38bdf8">RESEARCHER · AI & CYBERSECURITY </text>
+  <text x="72" y="92" font-size="15" font-weight="600" letter-spacing="3.2" fill="#38bdf8">RESEARCHER · AI &amp; CYBERSECURITY </text>
   <text x="70" y="160" font-size="62" font-weight="700" fill="#f8fafc" letter-spacing="-1">Veysel Alevcan</text>
   <text x="72" y="204" font-size="26" font-weight="500" fill="#cbd5e1">AI security for industrial control systems</text>
   <text x="72" y="238" font-size="18" fill="#94a3b8">Detect attacks. Respond safely. Make the AI hard to attack.</text>
