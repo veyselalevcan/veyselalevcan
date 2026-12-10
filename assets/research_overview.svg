@@ -86,7 +86,7 @@
       <g transform="translate(24,104)">
         <circle cx="4" cy="-5" r="3" fill="#a78bfa"/><text x="18">Adversarial attacks: FGSM, PGD</text>
         <circle cx="4" cy="29" r="3" fill="#a78bfa"/><text x="18" y="34">Adversarial AI Engine stress tests</text>
-        <circle cx="4" cy="63" r="3" fill="#a78bfa"/><text x="18" y="68">AI-aware threat modeling</text>
+        <circle cx="4" cy="63" r="3" fill="#a78bfa"/><text x="18" y="68">LLM agent supervisor</text>
         <circle cx="4" cy="97" r="3" fill="#a78bfa"/><text x="18" y="102">EU AI Act, NIST AI RMF alignment</text>
         <circle cx="4" cy="131" r="3" fill="#a78bfa"/><text x="18" y="136">Resilience index for classifiers</text>
       </g>
@@ -116,9 +116,9 @@
   <g text-anchor="middle">
     <g transform="translate(168,0)"><text y="690" font-size="30" font-weight="700" fill="#38bdf8">3</text><text y="716" font-size="14.5" fill="#94a3b8">journal papers (IEEE Access)</text></g>
     <g transform="translate(384,0)"><text y="690" font-size="30" font-weight="700" fill="#2dd4bf">4</text><text y="716" font-size="14.5" fill="#94a3b8">accepted conference papers</text></g>
-    <g transform="translate(600,0)"><text y="690" font-size="30" font-weight="700" fill="#fbbf24">2</text><text y="716" font-size="14.5" fill="#94a3b8">public datasets on Zenodo</text></g>
+    <g transform="translate(600,0)"><text y="690" font-size="30" font-weight="700" fill="#fbbf24">3</text><text y="716" font-size="14.5" fill="#94a3b8">public datasets on Zenodo</text></g>
     <g transform="translate(816,0)"><text y="690" font-size="30" font-weight="700" fill="#a78bfa">4</text><text y="716" font-size="14.5" fill="#94a3b8">open research repositories</text></g>
-    <g transform="translate(1032,0)"><text y="690" font-size="30" font-weight="700" fill="#fb7185">5</text><text y="716" font-size="14.5" fill="#94a3b8">EU-funded projects</text></g>
+    <g transform="translate(1032,0)"><text y="690" font-size="30" font-weight="700" fill="#fb7185">4</text><text y="716" font-size="14.5" fill="#94a3b8">EU-funded projects</text></g>
   </g>
   <g stroke="#94a3b8" stroke-opacity="0.15"><line x1="276" y1="668" x2="276" y2="716"/><line x1="492" y1="668" x2="492" y2="716"/><line x1="708" y1="668" x2="708" y2="716"/><line x1="924" y1="668" x2="924" y2="716"/></g>
 </svg>
