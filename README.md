@@ -98,11 +98,10 @@ Eight defensive Microsoft 365 Copilot agents, built with Copilot Agent Builder. 
 | [Zone-Partitioned Split Learning for Anomaly Detection in Industrial Control Systems: A Protocol-Fixed Evaluation of Detection, Resilience and Leakage](https://github.com/veyselalevcan/zone-partitioned-split-learning-ics) | IEEE OJIES (submitted) | [Code](https://github.com/veyselalevcan/zone-partitioned-split-learning-ics) · [Protocol](https://github.com/veyselalevcan/zone-partitioned-split-learning-ics/blob/main/DESIGN.md) · [Dataset](https://doi.org/10.5281/zenodo.24684448) |
 | [A Decentralized Federated WGAN-GP Framework for Anomaly Detection in Industrial Control Systems](https://ieeexplore.ieee.org/abstract/document/11569888/) | IEEE Access, 2026 (published) | [IEEE Xplore](https://ieeexplore.ieee.org/abstract/document/11569888/) · [DOI](https://doi.org/10.1109/ACCESS.2026.3704897) · [Code](https://github.com/veyselalevcan/OT-ICS-Cybersecurity-Federated-Learning-and-GenerativeAI) |
 | [GRAD-RL: Autonomous Cyber-Physical Defense for Industrial Control Systems via Graph-Augmented Hybrid AI and MITRE ATT&CK-Aligned Threat Classification](https://github.com/veyselalevcan/GRAD-RL-Autonomous-Cyber-Physical-Defense-for-ICS) | IEEE Access (under review) | [Code](https://github.com/veyselalevcan/GRAD-RL-Autonomous-Cyber-Physical-Defense-for-ICS) · [Dataset](https://doi.org/10.5281/zenodo.20433521) |
-| AI-Aware Threat Modeling for Secure Healthcare IoT (second author) | IEEE Access (under revision) | |
 | [When Ship Sensors Lie: Testing Autonomous Cyber Defence on a Virtual Vessel](https://github.com/veyselalevcan/GRAD-RL--Maritime-Digital-Twin-testbed-MaCySTe) | [10th NATO NMIOTC Cyber Security Conference](https://nmiotc.nato.int/nmiotc-annual-conferences/cyber-security-conference/), 2026 | [Code](https://github.com/veyselalevcan/GRAD-RL--Maritime-Digital-Twin-testbed-MaCySTe) · [Dataset](https://doi.org/10.5281/zenodo.21130212) |
-| [Beyond the Efficiency-Efficacy Dilemma: A Critical Analysis of Transferability in Adversarial Malware Detection](https://github.com/veyselalevcan/Adversarial_Machine_Learning) | [IEEE RTSI 2026](https://2026.ieee-rtsi.org/), Finland | [Code](https://github.com/veyselalevcan/Adversarial_Machine_Learning) |
-| Communication-Efficient Federated Anomaly Detection Across the IT/OT DMZ: A Deployment Architecture for Industrial Control Systems | [IEEE ETFA 2026](https://etfa2026.ieee-ies.org/), Sweden | |
-| Physics-Informed Generative AI-Framework for Secure Anomaly Detection in Class-Imbalanced Industrial Control Systems | [ARES 2026 workshop](https://www.ares-conference.eu/iwaps), Sweden | |
+| [Beyond the Efficiency-Efficacy Dilemma: A Critical Analysis of Transferability in Adversarial Malware Detection](https://arxiv.org/abs/2611.33243) | [IEEE RTSI 2026](https://2026.ieee-rtsi.org/), Finland | [Code](https://github.com/veyselalevcan/Adversarial_Machine_Learning) |
+| [Communication-Efficient Federated Anomaly Detection Across the IT/OT DMZ: A Deployment Architecture for Industrial Control Systems](https://ieeexplore.ieee.org/abstract/document/11725204/) | [IEEE ETFA 2026](https://etfa2026.ieee-ies.org/), Sweden | |
+| [Physics-Informed Generative AI-Framework for Secure Anomaly Detection in Class-Imbalanced Industrial Control Systems](https://link.springer.com/chapter/10.1007/978-3-032-37218-5_1) | [ARES 2026](https://www.ares-conference.eu/iwaps), Sweden | |
 
 ## Open datasets
 
@@ -117,7 +116,7 @@ All datasets are released under CC BY 4.0.
 
 ## Funding
 
-My research is funded by the European Union under ANTIDOTE (101183162) and REMARKABLE (101086387), both Marie Skłodowska-Curie Actions projects, and under RECITALS (101168490), AIAS (101131292) and NITRO (101145872), with national funds from FCT under UID/6486/2025.
+My research is funded by the European Union under AIAS (101131292), ANTIDOTE (101183162), RECITALS (101168490) and REMARKABLE (101086387), both Marie Skłodowska-Curie Actions projects, and with national funds from FCT under UID/6486/2025.
 
 * * *
 
