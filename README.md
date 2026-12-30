@@ -98,6 +98,32 @@ I build AI that protects industrial control systems (OT) and evaluate how LLM ag
   </tr>
 </table>
 
+## Law search and water networks
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <sub>08 / LEGAL SEARCH</sub>
+      <h3><a href="https://github.com/veyselalevcan/eu-law-search-assistant">EU Law Search Assistant</a></h3>
+      <p>Local search over EU and Portuguese cybersecurity and data laws, including GDPR, NIS2, the Cyber Resilience Act and the AI Act, with cited answers. One model rewrite of an everyday question cut missed clauses from 50 to 15 of 75 GDPR questions, compared with the best free search.</p>
+      <p>
+        <a href="https://github.com/veyselalevcan/eu-law-search-assistant"><b>Repository →</b></a> &nbsp;·&nbsp;
+        <a href="https://github.com/veyselalevcan/eu-law-search-assistant/blob/HEAD/docs/report.md"><b>Report →</b></a> &nbsp;·&nbsp;
+        <a href="https://doi.org/10.5281/zenodo.25769071"><b>Zenodo →</b></a>
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <sub>09 / WATER NETWORKS</sub>
+      <h3><a href="https://github.com/veyselalevcan/ot-cascade">OT-Cascade: Water Network Attack Impact</a></h3>
+      <p>Which areas lose water when a controller is compromised? 1,728 simulated attack scenarios on three networks, comparing local device data, the network graph and system dynamics.</p>
+      <p>
+        <a href="https://github.com/veyselalevcan/ot-cascade"><b>Repository →</b></a> &nbsp;·&nbsp;
+        <a href="https://doi.org/10.5281/zenodo.25626764"><b>Dataset →</b></a>
+      </p>
+    </td>
+  </tr>
+</table>
+
 ## Copilot agents for security teams
 
 Eight defensive Microsoft 365 Copilot agents, built with Copilot Agent Builder. Instructions, skills and knowledge sources are open, so you can rebuild any of them in your own tenant.
@@ -149,6 +175,7 @@ Eight defensive Microsoft 365 Copilot agents, built with Copilot Agent Builder. 
 | [Zone-Partitioned Split Learning ICS Artifacts](https://doi.org/10.5281/zenodo.24684448) | Protocol-fixed split learning and cross-campaign FL evaluation artifacts across SWaT, WADI, and HAI 20.07 ([Code](https://github.com/veyselalevcan/zone-partitioned-split-learning-ics)) |
 | [GRFICSv3 MITRE-Annotated ICS Security Dataset](https://doi.org/10.5281/zenodo.20433521) | 90,728 samples from a chemical-process digital twin, with every attack mapped to MITRE ATT&CK for ICS |
 | [GRAD-RL Maritime Dataset](https://doi.org/10.5281/zenodo.21130212) | Live telemetry and attack scenarios from the MaCySTe virtual ship |
+| [When Water Controllers Are Hacked: A Dataset of Simulated Cyberattacks on Water Networks](https://doi.org/10.5281/zenodo.25626764) | Simulated controller attacks on the C-Town, Net6 and Richmond water networks: labels, features and model predictions ([Code](https://github.com/veyselalevcan/ot-cascade)) |
 
 All datasets are released under CC BY 4.0.
 
