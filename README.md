@@ -1,3 +1,5 @@
+https://github.com/user-attachments/assets/0e3b24c8-b45d-4bf1-8472-3215ba25907a
+
 <p align="center">
   <img src="./assets/header.svg" width="100%" alt="Veysel Alevcan. AI security for industrial systems. A virtual ship, an industrial plant and a shield.">
 </p>
